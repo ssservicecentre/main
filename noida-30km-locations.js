@@ -34,7 +34,15 @@
     "Mohan Nagar", "Loni", "Ankur Vihar", "Govindpuram", "Crossings Republik",
     "Mayur Vihar Phase 1", "Mayur Vihar Phase 2", "Mayur Vihar Phase 3", "Patparganj", "IP Extension",
     "Laxmi Nagar", "Preet Vihar", "Anand Vihar", "Vivek Vihar", "Dilshad Garden", "Shahdara",
-    "Noida Extension", "Gejha", "Yakubpur", "Basi Bahuddin Nagar", "Parthala Chowk", "Kulesara"
+    "Noida Extension", "Gejha", "Yakubpur", "Basi Bahuddin Nagar", "Parthala Chowk", "Kulesara",
+    "Rajat Vihar", "Shramik Kunj", "Shatabdi Vihar", "Kendriya Vihar", "Jalvayu Vihar", "Arun Vihar",
+    "Naya Bans", "Jhundpura", "Nagla Nagli", "Nagla Charandas", "Asagarpur", "Wajidpur", "Sultanpur",
+    "Raipur Khadar", "Tilapta", "Malakpur", "Devla", "Aimnabad", "Jalpura", "Chauganpur",
+    "Dabra", "Junpat", "Makoda", "Pali", "Bhola Rawal", "Sunpura", "Girdharpur", "Kheda Dharampura",
+    "Duryai", "Milak Lachhi", "Sadopur", "Roza Jalalpur", "Roza Yakubpur", "Chipiyana",
+    "Chithera", "Beel Akbarpur", "Kathera", "Kot", "Bishnuli", "Palla", "Bodaki", "Ajaibpur",
+    "Chholas", "Jarcha", "Bilaspur Greater Noida", "Rabupura", "Murshadpur", "Ghanghola",
+    "Sirsa", "Luksar", "Khanpur", "Ghori Bachhera", "Sakipur", "Aichhar", "Rampur", "Dhanda"
   ];
 
   const bases = Array.from(new Set([...noidaSectors, ...subSectors, ...gnoidaSectors, ...hubs]));
@@ -44,7 +52,8 @@
     "Pocket 1", "Pocket 2", "Pocket 3", "Pocket 4", "Main Market", "Near Metro Station",
     "Phase 1", "Phase 2", "Extension", "RWA Society", "Service Lane", "Industrial Area",
     "Residential Enclave", "Green Belt", "Chowk", "Bus Stand", "Main Road", "C-Block Market",
-    "D-Block Market", "A-Block", "B-Block", "E-Block", "F-Block"
+    "D-Block Market", "A-Block", "B-Block", "E-Block", "F-Block", "G-Block", "H-Block",
+    "Sector Road", "Inner Marg", "Outer Marg", "Pocket A", "Pocket B", "Pocket C", "Pocket D"
   ];
 
   const seen = new Set();
