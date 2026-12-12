@@ -8,6 +8,7 @@
 
     <!-- Tailwind CSS & Theme Config -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="noida-30km-locations.js" defer></script>
     <script>
         tailwind.config = {
             theme: {
@@ -535,15 +536,18 @@
         ];
 
         function buildLocations(city) {
-            const hubs = VIRAL_HUBS[city] || [];
-            const list = [];
-            for (const hub of hubs) {
-                for (const sub of SUB_ZONES) {
-                    list.push(sub ? `${hub} ${sub}` : hub);
-                }
-            }
-            return list;
-        }
+  if (city === "Noida" && Array.isArray(window.NOIDA_30KM_LOCATIONS)) {
+    return window.NOIDA_30KM_LOCATIONS;
+  }
+  const hubs = VIRAL_HUBS[city] || [];
+  const list = [];
+  for (const hub of hubs) {
+    for (const sub of SUB_ZONES) {
+      list.push(sub ? `${hub} ${sub}` : hub);
+    }
+  }
+  return list;
+}
 
         let allLocations = buildLocations(CITY);
         let filteredLocations = [...allLocations];
